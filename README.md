@@ -26,5 +26,5 @@ I build practical software solutions that turn repetitive manual workflows into 
 
 ### 📫 Connect with Me
 
-* **LinkedIn:** [linkedin.com/in/renatomonte](https://linkedin.com/in/renatomonte)
-* **Email:** renato.monte.dev@gmail.com
+* **LinkedIn:** [linkedin.com/in/renatomonte](https://www.linkedin.com/in/renato-monte-a14134428/)
+* **Email:** monte.dev00@gmail.com

@@ -1,16 +1,30 @@
-## Hi there 👋
+### Hi, I'm Renato Monte 👋
 
-<!--
-**montedev-world/montedev-world** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mathematics Graduate (UFF) | Python Automation & Data Analytics**
 
-Here are some ideas to get you started:
+I build practical software solutions that turn repetitive manual workflows into automated, data-driven systems. My background combines formal mathematical and statistical modeling with hands-on Python development, browser automation, and Linux system administration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+
+* **Languages:** Python, SQL, Bash, LaTeX
+* **Automation & Web:** Playwright, REST APIs, Web Scraping, Git/GitHub
+* **Data & Dashboards:** Streamlit, Pandas, Google Sheets API, Statistical Analysis
+* **Systems & Infra:** Linux (Arch, Debian), LUKS/LVM, Restic, Rclone, Syncthing
+
+---
+
+### 📌 Featured Projects
+
+* **[Bakery Analytics & Operations Dashboard](#)** — Multi-page **Streamlit** application integrated with **Google Sheets** to track sales, raw material inventory, customer rankings, and financial KPIs.
+* **[AI Receipt & Expense Tracker](#)** — Automated expense-logging tool powered by **Python** and **Gemini API** to parse receipt data and maintain chronologically sorted financial records.
+* **[Order & Customer Workflow Automation](#)** — Browser automation pipeline built with **Playwright** and **Python** to streamline customer order summaries and reduce manual administrative tasks.
+* **[Custom Lightweight Linux Kiosk ISO](#)** — Minimalist Linux environment built from scratch with Xorg/Xinit and automated backup scripts (Restic/Rclone).
+
+---
+
+### 📫 Connect with Me
+
+* **LinkedIn:** [linkedin.com/in/renatomonte](https://linkedin.com/in/renatomonte)
+* **Email:** renato.monte.dev@gmail.com
